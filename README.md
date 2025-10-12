@@ -1,4 +1,3 @@
-Aqui está o README em português para o seu repositório:
 
 ---
 
