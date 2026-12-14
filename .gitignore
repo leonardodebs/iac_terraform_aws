@@ -1,8 +1,5 @@
-# Local .terraform directories
-**/.terraform/*
 
-# .tfstate files
-*.tfstate
-*.tfstate.*
-*.pem
-*.pub
+# lixo do sistema e do Python
+*:Zone.Identifier
+__pycache__/
+*.pyc
